@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', function() {
     /* ==========================================
        CONSOLE LOG - Helpful information
        ========================================== */
-    console.log('✨ Zuniga Glez Cleaning Service LLC - Website Loaded Successfully!');
+    console.log('✨ Dust-N-Shine, LLC - Website Loaded Successfully!');
     console.log('📷 Click on the image area to upload your own photo');
     console.log('💾 Uploaded images are saved locally and will persist on page reload');
     console.log('🧹 To clear the saved image, call: clearHeroImage()');
